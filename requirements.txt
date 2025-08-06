@@ -1,0 +1,9 @@
+neo4j==5.13.0
+langchain==0.3.26
+langchain-community==0.3.26
+langchain-groq==0.3.4
+pydantic>=2.7.4
+typing-extensions
+-U langchain-neo4j
+requests
+python-dotenv
